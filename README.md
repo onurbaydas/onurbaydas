@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="assets/header.svg" alt="Onur Baydaş — Systems &amp; Infrastructure Engineer" width="100%" />
+  <img src="assets/header-brutal.svg" alt="Onur Baydaş — Systems &amp; Infrastructure Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -109,5 +109,5 @@ onur:
 
 <!-- Footer -->
 <p align="center">
-  <img src="assets/footer.svg" alt="EOF // onurbaydas.com" width="100%" />
+  <img src="assets/footer-brutal.svg" alt="EOF // onurbaydas.com" width="100%" />
 </p>
