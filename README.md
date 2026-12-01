@@ -1,113 +1,113 @@
 <!-- Header -->
 <p align="center">
-  <img src="assets/header.svg" alt="Onur Baydaş" width="100%" />
+  <img src="assets/header.svg" alt="Onur Baydaş — Systems &amp; Infrastructure Engineer" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://onurbaydas.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=900&color=4FC3F7&center=true&vCenter=true&width=640&lines=On-prem+infrastructure+%C2%B7+design+%26+operations;Virtualization+%C2%B7+Software-Defined+Storage+%C2%B7+HCI;GPU+Partitioning+%C2%B7+HPC+Job+Scheduling;Container+Security+%C2%B7+Policy-as-Code;Ger%C3%A7ek+olaylardan+teknik+yaz%C4%B1lar" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3200&pause=900&color=E5E5E5&background=080808&center=true&vCenter=true&width=720&height=42&lines=ON-PREM+INFRASTRUCTURE+%2F%2F+DESIGN+%26+OPERATIONS;VIRTUALIZATION+%C2%B7+SOFTWARE-DEFINED+STORAGE+%C2%B7+HCI;GPU+PARTITIONING+%C2%B7+HPC+JOB+SCHEDULING;CONTAINER+SECURITY+%C2%B7+POLICY-AS-CODE;POSTMORTEMS+%26+WRITE-UPS+FROM+PRODUCTION+INCIDENTS" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://onurbaydas.com"><img src="https://img.shields.io/badge/Blog-onurbaydas.com-0f2027?style=for-the-badge&logo=readdotcv&logoColor=4FC3F7" alt="Blog" /></a>
-  <img src="https://komarev.com/ghpvc/?username=onurbaydas&style=for-the-badge&color=203a43&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme" alt="Profile views" />
+  <a href="https://onurbaydas.com"><img src="https://img.shields.io/badge/BLOG-ONURBAYDAS.COM-0a0a0a?style=for-the-badge&logo=readdotcv&logoColor=ff3300&labelColor=171717" alt="Blog" /></a>
+  <img src="https://komarev.com/ghpvc/?username=onurbaydas&style=for-the-badge&color=0a0a0a&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
 
-## Hakkımda
+## 01 // ABOUT
 
-Türkiye'de çalışan bir **sistem ve altyapı mühendisiyim**. 2024'ten bu yana on-prem altyapı tasarlıyor, kuruyor, işletiyor ve sorun gideriyorum: yönetilen bir bulut servisine yaslanamadığınız, donanımdan depolamaya, kimlikten iş zamanlamaya kadar **her katmanın sizin sorumluluğunuzda olduğu** ortamlar.
+I am a **Systems &amp; Infrastructure Engineer** based in Turkey. Since 2024, I have been designing, deploying, operating, and troubleshooting on-prem infrastructure: environments where you cannot lean on a managed cloud service, and **every layer from bare-metal hardware and storage to identity and job scheduling is your responsibility**.
 
-Virtualization, storage, GPU altyapısı, yedekleme ve izleme konularında çalışıyorum.
+My work focuses on virtualization, storage, GPU infrastructure, backup, and observability.
 
 ```yaml
 onur:
-  rol: Systems & Infrastructure Engineer
-  deneyim: 2024'ten beri on-prem altyapı (design · deployment · operations)
-  konum: Türkiye
-  odak: [on-prem, virtualization, gpu-infrastructure, hpc, container-security, observability]
-  şu_an:
-    - Çok kullanıcılı GPU altyapısında scheduling, partitioning ve izolasyon
-    - Virtualization ve software-defined storage cluster'larının işletimi
-    - Backup, monitoring ve high availability
-    - Canlı ortam deneyimlerinden Türkçe/İngilizce teknik yazılar
+  role: Systems & Infrastructure Engineer
+  experience: On-prem infrastructure since 2024 (design · deployment · operations)
+  location: Turkey
+  focus: [on-prem, virtualization, gpu-infrastructure, hpc, container-security, observability]
+  current:
+    - Scheduling, partitioning, and isolation on multi-tenant GPU infrastructure
+    - Operating virtualization and software-defined storage clusters
+    - Backup, monitoring, and high availability
+    - Technical write-ups from production incidents (EN / TR)
 ```
 
-## 🛠️ Neler Üzerinde Çalışıyorum
+## 02 // FOCUS AREAS
 
-| Alan | Detay |
+| DOMAIN | SCOPE |
 | :--- | :--- |
-| 🖥️ **Virtualization & Storage** | Cluster tabanlı virtualization, software-defined storage, hyperconverged infrastructure (HCI), enterprise NAS ve ZFS tabanlı depolama |
-| 🎮 **GPU Altyapısı** | Yapay zekâ ve araştırma iş yükleri için GPU sunucuları ve cluster'ları, GPU partitioning ve virtual GPU, HPC job scheduling, stres testi ve driver/framework uyumluluğu |
-| 👥 **Çok Kullanıcılı Platformlar** | Paylaşımlı Linux iş istasyonları: kullanıcı izolasyonu, kaynak yönetimi, container erişim kontrolü, günlük operasyon |
-| 🔐 **Container Güvenliği** | Paylaşımlı makinelerde container runtime'ı kısıtlamak, policy-as-code ile authorization, cross-user izolasyon açıkları |
-| 🪪 **Kimlik & Erişim** | Directory services ve identity management, Kerberos ile kimlik doğrulama, network home directories, PAM entegrasyonu |
-| 💾 **Backup & DR** | Hyperconverged backup, deduplication backup appliance'ları, yedekleme izleme ve raporlama |
-| ♻️ **High Availability** | Cluster resource management, block-level replication, active/passive servis failover |
-| 📈 **Observability** | Metrics, centralized logging, alerting ve dashboard'lar; merkezi syslog toplama |
-| 🔧 **Donanım & Yaşam Döngüsü** | Rack sunucu kurulumu, out-of-band management (BMC), RAID controller ve disk arızası analizi, vendor support süreçleri |
-| 🌐 **Network & Security** | Next-generation firewall yönetimi, segmentasyon, yönetim ağı tasarımı |
+| **VIRTUALIZATION &amp; STORAGE** | Cluster-based virtualization, software-defined storage, hyperconverged infrastructure (HCI), enterprise NAS, and ZFS-backed storage |
+| **GPU INFRASTRUCTURE** | GPU servers and clusters for AI and research workloads, GPU partitioning and virtual GPUs, HPC job scheduling, stress testing, and driver/framework compatibility |
+| **MULTI-TENANT PLATFORMS** | Shared Linux workstations: user isolation, resource governance, container access control, and daily operations |
+| **CONTAINER SECURITY** | Restricting container runtimes on shared hosts, policy-as-code authorization, and closing cross-user isolation gaps |
+| **IDENTITY &amp; ACCESS** | Directory services and identity management, Kerberos authentication, network home directories, and PAM integration |
+| **BACKUP &amp; DR** | Hyperconverged backup, deduplication backup appliances, backup monitoring, and reporting |
+| **HIGH AVAILABILITY** | Cluster resource management, block-level replication, and active/passive service failover |
+| **OBSERVABILITY** | Metrics, centralized logging, alerting, and dashboards; centralized syslog aggregation |
+| **HARDWARE &amp; LIFECYCLE** | Rack server deployment, out-of-band management (BMC), RAID controller and disk failure analysis, and vendor support escalation |
+| **NETWORK &amp; SECURITY** | Next-generation firewall administration, network segmentation, and management network architecture |
 
-## 🧰 Uzmanlık Alanları
+## 03 // STACK &amp; CAPABILITIES
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Virtualization-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Software--Defined%20Storage-203a43?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HCI-2c5364?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ZFS%20Storage-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/High%20Availability-203a43?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/VIRTUALIZATION-080808?style=for-the-badge" alt="Virtualization" />
+  <img src="https://img.shields.io/badge/SOFTWARE--DEFINED%20STORAGE-141414?style=for-the-badge" alt="Software-Defined Storage" />
+  <img src="https://img.shields.io/badge/HCI-1f1f1f?style=for-the-badge" alt="HCI" />
+  <img src="https://img.shields.io/badge/ZFS%20STORAGE-080808?style=for-the-badge" alt="ZFS Storage" />
+  <img src="https://img.shields.io/badge/HIGH%20AVAILABILITY-141414?style=for-the-badge" alt="High Availability" />
   <br/>
-  <img src="https://img.shields.io/badge/GPU%20Computing-2c5364?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GPU%20Partitioning-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/HPC%20Scheduling-203a43?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/VDI-2c5364?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GPU%20COMPUTING-1f1f1f?style=for-the-badge" alt="GPU Computing" />
+  <img src="https://img.shields.io/badge/GPU%20PARTITIONING-080808?style=for-the-badge" alt="GPU Partitioning" />
+  <img src="https://img.shields.io/badge/HPC%20SCHEDULING-141414?style=for-the-badge" alt="HPC Scheduling" />
+  <img src="https://img.shields.io/badge/VDI-1f1f1f?style=for-the-badge" alt="VDI" />
   <br/>
-  <img src="https://img.shields.io/badge/Containerization-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Kubernetes-203a43?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Policy--as--Code-2c5364?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Configuration%20Management-0f2027?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CONTAINERIZATION-080808?style=for-the-badge" alt="Containerization" />
+  <img src="https://img.shields.io/badge/KUBERNETES-141414?style=for-the-badge" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/POLICY--AS--CODE-1f1f1f?style=for-the-badge" alt="Policy-as-Code" />
+  <img src="https://img.shields.io/badge/CONFIGURATION%20MANAGEMENT-080808?style=for-the-badge" alt="Configuration Management" />
   <br/>
-  <img src="https://img.shields.io/badge/Linux%20Administration-203a43?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Identity%20%26%20Access%20Mgmt-2c5364?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Network%20Security-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Backup%20%26%20DR-203a43?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LINUX%20ADMINISTRATION-141414?style=for-the-badge" alt="Linux Administration" />
+  <img src="https://img.shields.io/badge/IDENTITY%20%26%20ACCESS%20MGMT-1f1f1f?style=for-the-badge" alt="Identity & Access Mgmt" />
+  <img src="https://img.shields.io/badge/NETWORK%20SECURITY-080808?style=for-the-badge" alt="Network Security" />
+  <img src="https://img.shields.io/badge/BACKUP%20%26%20DR-141414?style=for-the-badge" alt="Backup & DR" />
   <br/>
-  <img src="https://img.shields.io/badge/Observability-2c5364?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Server%20Hardware-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Python-203a43?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Bash-2c5364?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Technical%20Writing-0f2027?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OBSERVABILITY-1f1f1f?style=for-the-badge" alt="Observability" />
+  <img src="https://img.shields.io/badge/SERVER%20HARDWARE-080808?style=for-the-badge" alt="Server Hardware" />
+  <img src="https://img.shields.io/badge/PYTHON-141414?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/badge/BASH-1f1f1f?style=for-the-badge" alt="Bash" />
+  <img src="https://img.shields.io/badge/TECHNICAL%20WRITING-080808?style=for-the-badge" alt="Technical Writing" />
 </p>
 
-## ✍️ Son Blog Yazılarım
+## 04 // RECENT FIELD NOTES
 
-> Canlı ortamda gerçekten karşılaştığım sorunları yazıyorum: sessiz hatalar, yanıltıcı dokümantasyon ve dokümanın söylemediğini kaynak kodun nasıl söylediği.
+> I write about issues encountered in live production environments: silent failures, misleading documentation, and what the source code reveals when the docs stay silent.
 
 <!-- BLOG-POST-LIST:START -->
-- [Bir Kullanıcı, İki UID: Domain&#39;e Bağlı TrueNAS&#39;ta NFSv4, Kerberos ve Docker](https://onurbaydas.com/posts/nfs-uid-mismatch/)
-- [OPA ile Docker Authorization: Sessiz Fail-Open ve Canlı Ortamdan Dersler](https://onurbaydas.com/posts/docker-authz-opa/)
+- [One User, Two UIDs: NFSv4, Kerberos, and Docker on Domain-Joined TrueNAS](https://onurbaydas.com/posts/nfs-uid-mismatch/)
+- [Docker Authorization with OPA: Silent Fail-Open and Lessons from Production](https://onurbaydas.com/posts/docker-authz-opa/)
 <!-- BLOG-POST-LIST:END -->
 
-<p align="right"><a href="https://onurbaydas.com">Tüm yazılar →</a></p>
+<p align="right"><a href="https://onurbaydas.com">ALL POSTS →</a></p>
 
-## 📊 GitHub İstatistikleri
+## 05 // TELEMETRY
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=onurbaydas&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&locale=tr" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=onurbaydas&theme=tokyonight&hide_border=true&locale=tr" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=onurbaydas&show_icons=true&bg_color=050505&border_color=262626&title_color=ffffff&text_color=a3a3a3&icon_color=ff3300&border_radius=0&hide_border=false&include_all_commits=true&count_private=true&locale=en" alt="GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=onurbaydas&background=050505&border=262626&stroke=1f1f1f&ring=ff3300&fire=ff3300&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff3300&sideLabels=a3a3a3&dates=737373&border_radius=0&locale=en" alt="GitHub Streak" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/onurbaydas/onurbaydas/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/onurbaydas/onurbaydas/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/onurbaydas/onurbaydas/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/onurbaydas/onurbaydas/output/github-snake-dark.svg" />
   </picture>
 </p>
 
 <!-- Footer -->
 <p align="center">
-  <img src="assets/footer.svg" alt="" width="100%" />
+  <img src="assets/footer.svg" alt="EOF // onurbaydas.com" width="100%" />
 </p>
